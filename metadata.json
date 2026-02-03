@@ -1,0 +1,5 @@
+{
+  "name": "FortressKey",
+  "description": "A high-security, dual-engine password generator featuring cryptographically secure local generation and AI-powered mnemonic passphrases using Gemini.",
+  "requestFramePermissions": []
+}
